@@ -1,3 +1,30 @@
+Version 1.5.1d (November 2026)
+
+Save compatible with 1.5.x
+
+Modified:
+    Mission chains have been adjusted for smoother gameplay.
+    Intel has been adjusted for better pathfinding.
+
+Fixed:
+
+
+Note:
+    I'm counting on your feedback to help me adjust the default settings for the current system sizes.
+
+Version 1.5.1c (November 2026)
+
+Save compatible with 1.5.x
+
+Modified:
+    LunaLib settings adjusted for better translatability
+
+Fixed:
+
+
+Note:
+    I'm counting on your feedback to help me adjust the default settings for the current system sizes.
+
 Version 1.5.1b (November 2026)
 
 Save compatible with 1.5.x
