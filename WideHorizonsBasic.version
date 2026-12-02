@@ -5,8 +5,8 @@
   "modVersion": {
     "major": 1,
     "minor": 5,
-    "patch": 1d
+    "patch": 1e
   },
-  "directDownloadURL": "https://github.com/Taiwendo/WideHorizons/releases/download/v1.5.1d/Wide.Horizons.v1.5.1d.zip",
+  "directDownloadURL": "https://github.com/Taiwendo/WideHorizons/releases/download/v1.5.1e/Wide.Horizons.v1.5.1e.zip",
   "changelogURL": "https://raw.githubusercontent.com/Taiwendo/WideHorizons/refs/heads/main/changelog_basic.txt"
 }
