@@ -1,3 +1,27 @@
+Version 1.5.2 (December 2026)
+
+Save compatible with 1.5.x
+Note: New content may not be generated correctly.
+It is recommended that you start a new game to experience the full content.
+
+Modified:
+    Boss fights have been completed.
+    New exploration content has been added.
+    The storyline has been completed and refined.
+    Custom Start: Part of a mission has been modified and fixed.
+    Added sector scaling support for Black Halo Coven's Empyrean system.
+    A new setting for cloud probability has been added.
+
+Fixed:
+    Fixed overlapping Empyrean systems during new campaign setup with VIC and Black Halo Coven. (thx lchronosl)
+    Blocked new colonies in Hybrasil Echo and Dark Star systems for both players and NPC factions, including in existing saves.
+    Nexerelin outposts can no longer be built in these systems.
+    Music plugin fixed.
+
+
+Note:
+    I'm counting on your feedback to help me adjust the default settings for the current system sizes.
+
 Version 1.5.1e (December 2026)
 
 Save compatible with 1.5.x
