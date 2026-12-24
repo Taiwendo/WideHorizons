@@ -1,3 +1,18 @@
+Version 1.5.3a (December 2026)
+
+Save compatible with 1.5.x
+
+Modified:
+    The boss fight from Origo was also implemented dynamically.
+    Made the story's conclusion easier to understand and added more options for the HUB. (Thanks, Conrad1991)
+
+Fixed:
+    The “Rules” dialog has been adjusted again to be correct for both versions of Starsector.
+
+
+Note:
+    I'm counting on your feedback to help me adjust the default settings for the current system sizes.
+
 Version 1.5.3 (December 2026)
 
 Save compatible with 1.5.x
